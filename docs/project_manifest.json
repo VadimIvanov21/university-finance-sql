@@ -1,0 +1,53 @@
+{
+  "tables": [
+    "study.program",
+    "study.curriculum",
+    "study.student_group",
+    "study.student",
+    "study.teacher",
+    "study.discipline",
+    "study.plan_discipline",
+    "study.seminarist",
+    "study.control_element",
+    "study.element_grade",
+    "study.attestation_result",
+    "study.rating",
+    "finance.contract",
+    "finance.retake",
+    "finance.discount_order",
+    "finance.discount",
+    "finance.charge",
+    "finance.payment",
+    "analytics.payment_total"
+  ],
+  "table_count": 19,
+  "function_count": 35,
+  "trigger_count": 26,
+  "reports": [
+    "-- r1. успеваемость по группам и дисциплинам",
+    "-- r2. академические долги и неполные ведомости",
+    "-- r3. начисления и оплаты по месяцам",
+    "-- r4. рейтинг и скидки",
+    "-- r5. заявления, счета и оплата повторного изучения",
+    "-- r6. академические и финансовые долги на две даты",
+    "-- r7. пропуски в ведомостях"
+  ],
+  "files": [
+    "sql/01_schema.sql",
+    "sql/02_seed.sql",
+    "sql/03_demo_data.sql",
+    "sql/04_analytics.sql",
+    "sql/05_reports.sql",
+    "sql/06_checks.sql"
+  ],
+  "data_origin": "Synthetic teaching fixtures. Names and birth dates anonymized before publication; no university export, credentials or connection strings.",
+  "schema_count": 3,
+  "file_sha256": {
+    "sql/01_schema.sql": "6a535e69b48906033b946464eea678954b9aaa87c19c5882683e29d37937e534",
+    "sql/02_seed.sql": "0ee303f82044df7d4b4178bf76f2ccd8132e162a8b5e303bc85f8ee122a48f52",
+    "sql/03_demo_data.sql": "e07fe1a169433db33b5b9ed3feb7e0f8fbb88c640c86e47136edc859c5b52940",
+    "sql/04_analytics.sql": "c692b4190d290aa412d4318b0c3dfe9c4557a0b4a13668693f3f0d84af3171fc",
+    "sql/05_reports.sql": "589e2030382c433012e01761a6f8d74fdf2faf665137a3b54d52d1673a70d7b5",
+    "sql/06_checks.sql": "102f700118f30d65b62d0d18331671e83c4c03626fbfa151a2a11e5b61a19b06"
+  }
+}

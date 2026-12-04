@@ -1,0 +1,163 @@
+{
+  "engine": "PostgreSQL 17.5 on aarch64-unknown-linux-gnu, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.74 (1092ec30a3fb1d46b1782ff1b4db5094d3d06ae5), 32-bit",
+  "steps": [
+    {
+      "file": "01_schema.sql",
+      "status": "passed",
+      "statements": 81
+    },
+    {
+      "file": "02_seed.sql",
+      "status": "passed",
+      "statements": 33
+    },
+    {
+      "file": "03_demo_data.sql",
+      "status": "passed",
+      "statements": 14
+    },
+    {
+      "file": "04_analytics.sql",
+      "status": "passed",
+      "statements": 20
+    }
+  ],
+  "reports": [
+    {
+      "report": "R1",
+      "rows": 14,
+      "columns": [
+        "program_code",
+        "group_code",
+        "plan_disc_id",
+        "discipline_name",
+        "lecturer_tab_num",
+        "expected",
+        "assessed",
+        "avg_grade",
+        "failed",
+        "fail_pct",
+        "program_avg",
+        "quality_rank"
+      ]
+    },
+    {
+      "report": "R2",
+      "rows": 137,
+      "columns": [
+        "program_code",
+        "group_code",
+        "student_id",
+        "full_name",
+        "expected",
+        "assessed",
+        "debt_plans",
+        "debt_credits",
+        "applications",
+        "debt_rank",
+        "group_debt_credits"
+      ]
+    },
+    {
+      "report": "R3",
+      "rows": 180,
+      "columns": [
+        "program_code",
+        "group_code",
+        "dt",
+        "charged",
+        "paid",
+        "change_month",
+        "change_year",
+        "charges_to_date",
+        "payments_to_date",
+        "net_balance"
+      ]
+    },
+    {
+      "report": "R4",
+      "rows": 168,
+      "columns": [
+        "rating_id",
+        "program_code",
+        "group_code",
+        "curriculum_id",
+        "enrollment_year",
+        "student_id",
+        "academic_year",
+        "publish_date",
+        "kro",
+        "place",
+        "cohort_size",
+        "eligible_grades",
+        "pct_by_rating",
+        "assigned_pct",
+        "kro_rank",
+        "discount_gap",
+        "cohort_avg_kro",
+        "cohort_discounts"
+      ]
+    },
+    {
+      "report": "R5",
+      "rows": 5,
+      "columns": [
+        "academic_year",
+        "program_code",
+        "discipline_name",
+        "target_year",
+        "applications",
+        "approved",
+        "billed",
+        "billed_amount",
+        "paid",
+        "unbilled",
+        "billed_pct",
+        "paid_pct",
+        "year_share",
+        "demand_rank"
+      ]
+    },
+    {
+      "report": "R6",
+      "rows": 24,
+      "columns": [
+        "dt",
+        "program_code",
+        "group_code",
+        "students",
+        "academic_debt",
+        "financial_debt",
+        "both_debts",
+        "debt",
+        "both_pct",
+        "debt_change",
+        "risk_rank"
+      ]
+    },
+    {
+      "report": "R7",
+      "rows": 6,
+      "columns": [
+        "program_code",
+        "group_code",
+        "plan_disc_id",
+        "discipline_name",
+        "students",
+        "missing_marks",
+        "missing_exams",
+        "program_share",
+        "quality_risk_rank",
+        "quality_sample"
+      ]
+    }
+  ],
+  "checks": {
+    "tables": 19,
+    "invalid_weights": 0,
+    "payment_total_mismatches": 0,
+    "demo_payment_left": 0,
+    "student_count": 488
+  },
+  "status": "passed"
+}
